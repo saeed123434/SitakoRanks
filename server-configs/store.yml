@@ -1,0 +1,94 @@
+# ==============================================================================
+# SitakoRanks - Rank Store Configuration
+# Platform: Paper 1.20.1 | MiniMessage & Adventure API
+# ==============================================================================
+
+currency:
+  name: "Coins"
+  unit-label: "Coins"
+  symbol: "🪙"
+
+gui:
+  title: "<dark_gray>✦ <gradient:#9863E7:#00CCFF><bold>SITAKO STORE</bold></gradient> <dark_gray>»</dark_gray> <gray>Ranks</gray>"
+  confirm-title: "<dark_gray>✦ <gradient:#32FF6A:#88FFAA><bold>CONFIRM PURCHASE</bold></gradient>"
+  size: 54
+
+ranks:
+  gang:
+    slot: 19
+    material: "LIME_CONCRETE"
+    price: 10
+    display: "<bold><gradient:#75FF00:#B8FF66:#32CC00:#B8FF66:#75FF00>✦ GANG RANK ✦</gradient></bold>"
+    features:
+      - "<green>✔</green> <white>Colored Chat & <gold>/hat</gold>, <gold>/anvil</gold>, <gold>/nick</gold></white>"
+      - "<green>✔</green> <white>Extra Homes (<aqua>VIP</aqua> limit) & <aqua>/spin</aqua></white>"
+      - "<green>✔</green> <white>Exclusive <green>Gang Kit</green></white>"
+      - "<green>✔</green> <white>Animated Neon Lime Rank Tag</white>"
+
+  hero:
+    slot: 21
+    material: "LAPIS_BLOCK"
+    price: 20
+    display: "<bold><gradient:#1800FF:#6688FF:#003BFF:#6688FF:#1800FF>✦ HERO RANK ✦</gradient></bold>"
+    features:
+      - "<green>✔</green> <white><gold>/workbench</gold>, <gold>/enderchest</gold> & <gold>/condense</gold></white>"
+      - "<green>✔</green> <white>ChatColor GUI, Bold Formatting & Colored Anvils</white>"
+      - "<green>✔</green> <white>Exclusive <aqua>Hero Kit</aqua></white>"
+      - "<green>✔</green> <white>Animated Electric Blue Rank Tag</white>"
+      - "<dark_gray>+ All perks included in Gang</dark_gray>"
+
+  elite:
+    slot: 23
+    material: "AMETHYST_BLOCK"
+    price: 35
+    display: "<bold><gradient:#7500A7:#B24DFF:#690096:#B24DFF:#7500A7>✦ ELITE RANK ✦</gradient></bold>"
+    features:
+      - "<green>✔</green> <white><gold>/back</gold> (Teleport), <gold>/feed</gold> & <gold>/near</gold></white>"
+      - "<green>✔</green> <white>BetterRTP Biome Teleport & VIP Max Jobs Level</white>"
+      - "<green>✔</green> <white>Glow Menu & Exclusive <light_purple>Elite Kit</light_purple></white>"
+      - "<green>✔</green> <white>Animated Royal Purple Rank Tag</white>"
+      - "<dark_gray>+ All perks included in Hero</dark_gray>"
+
+  legend:
+    slot: 25
+    material: "GOLD_BLOCK"
+    price: 55
+    display: "<bold><gradient:#CF7600:#FFAA33:#E78300:#FFAA33:#CF7600>✦ LEGEND RANK ✦</gradient></bold>"
+    features:
+      - "<green>✔</green> <white>RGB Hex Nicknames & Hex ChatColor</white>"
+      - "<green>✔</green> <white><gold>/ptime</gold>, <gold>/pweather</gold>, <gold>/smithingtable</gold> & HeadDB</white>"
+      - "<green>✔</green> <white>Exclusive <gold>Legend Kit</gold></white>"
+      - "<green>✔</green> <white>Animated Golden Wave Rank Tag</white>"
+      - "<dark_gray>+ All perks included in Elite</dark_gray>"
+
+  supreme:
+    slot: 30
+    material: "REDSTONE_BLOCK"
+    price: 80
+    display: "<bold><gradient:#D20000:#FF4444:#E00000:#FF4444:#D20000>✦ SUPREME RANK ✦</gradient></bold>"
+    features:
+      - "<green>✔</green> <white><gold>/back</gold> on Death & <gold>/repair</gold></white>"
+      - "<green>✔</green> <white>BetterRTP Delay Bypass & HeadDB Player Heads</white>"
+      - "<green>✔</green> <white>Exclusive <red>Supreme Kit</red></white>"
+      - "<green>✔</green> <white>Animated Crimson Wave Rank Tag</white>"
+      - "<dark_gray>+ All perks included in Legend</dark_gray>"
+
+  god:
+    slot: 32
+    material: "NETHER_STAR"
+    price: 120
+    display: "<bold><gradient:#FCFF00:#FFF799:#FFB800:#FFF799:#FCFF00>✦ GOD RANK ✦</gradient></bold>"
+    features:
+      - "<gold><bold>★ ULTIMATE DONOR RANK ★</bold></gold>"
+      - "<green>✔</green> <white><gold>/heal</gold>, <gold>/repair all</gold>, <gold>/tpahere</gold> & AFK Exempt</white>"
+      - "<green>✔</green> <white>BetterRTP Free & No-Cooldown + Rainbow Glow</white>"
+      - "<green>✔</green> <white>Max God Homes & Exclusive <yellow>God Kit</yellow></white>"
+      - "<green>✔</green> <white>Animated Electric Gold Rank Tag</white>"
+      - "<dark_gray>+ All perks included in Supreme</dark_gray>"
+
+messages:
+  prefix: "<dark_gray>[<gradient:#9863E7:#00CCFF>Store</gradient>]</dark_gray> "
+  purchase-success: "<green>✔ Congratulations! You have unlocked </green><rank><green> permanently!</green>"
+  insufficient-coins: "<red>✖ Not enough coins! Required: <gold>%price% Coins</gold>, You have: <yellow>%coins% Coins</yellow>.</red>"
+  already-owned: "<yellow>⚠ You already own </yellow><rank><yellow> or a higher rank!</yellow>"
+  broadcast: "<gold>✦ <yellow><bold>%player%</bold></yellow> <green>just purchased </green><rank><green> from /store! ✦</green>"

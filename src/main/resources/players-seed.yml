@@ -1,0 +1,68 @@
+# ==============================================================================
+# SitakoRanks - Migrated Legacy Players Seed (from LuckPerms export)
+# Imported once per player (matches BOTH UUID and case-insensitive username on join)
+# Subsequent /rank set or /rank reset commands are never overwritten.
+# ==============================================================================
+
+players:
+  saeed1234:
+    uuid: "8610ab89-e08e-3ef1-8634-bd11a4061297"
+    username: "saeed1234"
+    rank: "owner"
+    expires-at: 0
+    permissions:
+      - "*"
+
+  sitako_ns:
+    uuid: "63d32953-93f5-330a-b9bc-0e5370927545"
+    username: "sitako_ns"
+    rank: "owner"
+    expires-at: 0
+
+  reallilmmd:
+    uuid: "7d705f63-5033-3a8f-985d-0624a8a9afbb"
+    username: "reallilmmd"
+    rank: "developer"
+    expires-at: 0
+
+  a_germann:
+    uuid: "b0fee5f2-e289-3dc2-8c08-f3cbb7ac8eb3"
+    username: "A_Germann"
+    rank: "jr-moderator"
+    expires-at: 0
+
+  amir13941394:
+    uuid: "b6aed118-2db7-379f-ab78-2a4d6acd1779"
+    username: "amir13941394"
+    rank: "jr-helper"
+    expires-at: 0
+
+  tahasadeghipor1:
+    uuid: "42ed45af-60d8-369e-80a5-0d2258f27410"
+    username: "tahasadeghipor1"
+    rank: "builder"
+    expires-at: 0
+
+  craftingtable:
+    uuid: "d621946f-dac6-3988-ac48-ce6bdfd6097f"
+    username: "craftingtable"
+    rank: "media"
+    expires-at: 0
+
+  meow_x7:
+    uuid: "f89a1a3c-9fb3-33a1-8cf2-d7a2a63d7cb1"
+    username: "meow_x7"
+    rank: "sponsor"
+    expires-at: 0
+
+  c_r_o_n_y:
+    uuid: "62009409-a31a-39af-9f00-9ef9d68d4855"
+    username: "c_r_o_n_y"
+    rank: "sponsor"
+    expires-at: 0
+
+  _saman_:
+    uuid: "237ee815-7684-37e6-b23c-8aeac1359477"
+    username: "_Saman_"
+    rank: "elite"
+    expires-at: 1799925871000

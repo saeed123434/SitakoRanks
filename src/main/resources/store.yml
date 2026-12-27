@@ -1,0 +1,106 @@
+# ==============================================================================
+# SitakoRanks - TakoMC Survival Store (54-Slot Complete 8-Rank Showcase)
+# ==============================================================================
+currency:
+  name: "Coins"
+  unit-label: "Coins"
+  symbol: "C"
+gui:
+  title: "<#00FF5A><bold>✦ <gradient:#00FF5A:#FFD700>TAKOMC STORE</gradient> ✦</bold></#00FF5A>"
+  confirm-title: "<dark_gray>✦ <gradient:#32FF6A:#88FFAA><bold>CONFIRM</bold></gradient>"
+  size: 54
+ranks:
+  gang:
+    slot: 19
+    material: "LIME_DYE"
+    price: 10
+    display: "<bold><gradient:#75FF00:#B8FF66:#32CC00>✦ GANG RANK ✦</gradient></bold>"
+    features:
+      - "<dark_gray>TIER I • Starter Donor</dark_gray>"
+      - "<#64748B>• </#64748B><#CBD5E1><#4ADE80>5</#4ADE80> Homes • <#4ADE80>2</#4ADE80> Vaults • <#4ADE80>8</#4ADE80> AH Slots</#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1>Commands: <gold>/hat</gold>, <gold>/anvil</gold>, <gold>/nick</gold>, <gold>/rest</gold></#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1>Chat Colors, <gold>/spin</gold> & <#4ADE80>Gang Kit</#4ADE80></#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1>Animated Neon Lime Rank Tag</#CBD5E1>"
+  hero:
+    slot: 21
+    material: "LIGHT_BLUE_DYE"
+    price: 20
+    display: "<bold><gradient:#1800FF:#6688FF:#003BFF>✦ HERO RANK ✦</gradient></bold>"
+    features:
+      - "<dark_gray>TIER II • Utility Upgrade</dark_gray>"
+      - "<#64748B>• </#64748B><#CBD5E1><#38BDF8>6</#38BDF8> Homes • <#38BDF8>3</#38BDF8> Vaults • <#38BDF8>10</#38BDF8> AH Slots</#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1>Commands: <gold>/craft</gold>, <gold>/ec</gold>, <gold>/feed</gold>, <gold>/condense</gold></#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1><gold>/sellinv</gold>, Colored Nick, ChatColor & <#38BDF8>Hero Kit</#38BDF8></#CBD5E1>"
+      - "<#64748B>• </#64748B><#94A3B8>+ All perks from Gang</#94A3B8>"
+  elite:
+    slot: 23
+    material: "PURPLE_DYE"
+    price: 35
+    display: "<bold><gradient:#7500A7:#B24DFF:#690096>✦ ELITE RANK ✦</gradient></bold>"
+    features:
+      - "<dark_gray>TIER III • Flight & Combat QoL</dark_gray>"
+      - "<#64748B>• </#64748B><#CBD5E1><#C084FC>8</#C084FC> Homes • <#C084FC>5</#C084FC> Vaults • <#C084FC>14</#C084FC> AH Slots</#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1>Commands: <gold>/fly</gold> (+Trails), <gold>/heal</gold>, <gold>/back</gold>, <gold>/near</gold></#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1><gold>/fix</gold>, <gold>/trash</gold>, <gold>/loom</gold>, RTP Biomes & Glow Menu</#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1>40 Friends, <#C084FC>Elite Kit</#C084FC> & <#94A3B8>+ All Hero perks</#94A3B8></#CBD5E1>"
+  legend:
+    slot: 25
+    material: "ORANGE_DYE"
+    price: 55
+    display: "<bold><gradient:#CF7600:#FFAA33:#E78300>✦ LEGEND RANK ✦</gradient></bold>"
+    features:
+      - "<dark_gray>TIER IV • Pro Survival</dark_gray>"
+      - "<#64748B>• </#64748B><#CBD5E1><#FB923C>10</#FB923C> Homes • <#FB923C>7</#FB923C> Vaults • <#FB923C>18</#FB923C> AH Slots</#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1>Commands: <gold>/fix all</gold>, <gold>/nv</gold>, <gold>/ptime</gold>, <gold>/pweather</gold></#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1><gold>/sellmenu</gold>, Pickup <gold>/autosell</gold>, <gold>/backgui</gold> & RGB Nick</#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1>HeadDB, <#FB923C>Legend Kit</#FB923C> & <#94A3B8>+ All Elite perks</#94A3B8></#CBD5E1>"
+  god:
+    slot: 28
+    material: "GOLD_INGOT"
+    price: 80
+    display: "<bold><gradient:#FCFF00:#FFF799:#FFB800>✦ GOD RANK ✦</gradient></bold>"
+    features:
+      - "<dark_gray>TIER V • High Prestige</dark_gray>"
+      - "<#64748B>• </#64748B><#CBD5E1><#FDE047>12</#FDE047> Homes • <#FDE047>10</#FDE047> Vaults • <#FDE047>22</#FDE047> AH Slots</#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1>Commands: <gold>/back</gold> (Death), <gold>/smelt</gold>, <gold>/ext</gold></#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1><gold>/smithingtable</gold>, HeadDB Player Heads & No-Delay RTP</#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1><#FDE047>God Kit</#FDE047> & <#94A3B8>+ All Legend perks</#94A3B8></#CBD5E1>"
+  supreme:
+    slot: 30
+    material: "RED_DYE"
+    price: 120
+    display: "<bold><gradient:#D20000:#FF4444:#E00000>✦ SUPREME RANK ✦</gradient></bold>"
+    features:
+      - "<#F87171><bold>TIER VI • Cooldown Freedom</bold></#F87171>"
+      - "<#64748B>• </#64748B><#CBD5E1><#F87171>15</#F87171> Homes • <#F87171>14</#F87171> Vaults • <#F87171>28</#F87171> AH Slots</#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1>Commands: <gold>/tpahere</gold>, <gold>/skull</gold>, <gold>/smelt all</gold></#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1>0s Cooldowns (<gold>/heal</gold>, <gold>/feed</gold>, <gold>/fix</gold>, <gold>/smelt</gold>, <gold>/rtp</gold>)</#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1>Free RTP, AFK Exempt, Rainbow Glow, <#F87171>Supreme Kit</#F87171> & <#94A3B8>+ God</#94A3B8></#CBD5E1>"
+  partner:
+    slot: 32
+    material: "MAGENTA_DYE"
+    price: 160
+    display: "<bold><gradient:#FF2E93:#FF85C8:#D9167A>✦ PARTNER RANK ✦</gradient></bold>"
+    features:
+      - "<#FF85C8><bold>TIER VII • VIP Partner Tier</bold></#FF85C8>"
+      - "<#64748B>• </#64748B><#CBD5E1><#FF85C8>18</#FF85C8> Homes • <#FF85C8>18</#FF85C8> Vaults • <#FF85C8>35</#FF85C8> AH Slots</#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1>Exclusive <gold>/autosell inventory</gold> (Auto-Sell Full Inv!)</#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1>Enchanted <gold>/fix</gold> & Animated Magenta-Pink Tag</#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1>Exclusive <#FF85C8>Partner Kit</#FF85C8> & <#94A3B8>+ All perks from Supreme</#94A3B8></#CBD5E1>"
+  sponsor:
+    slot: 34
+    material: "NETHER_STAR"
+    price: 220
+    display: "<bold><gradient:#C6DEF1:#A9D1F0:#8CC3EF>✦ SPONSOR RANK ✦</gradient></bold>"
+    features:
+      - "<#A9D1F0><bold>TIER VIII • ULTIMATE TOP RANK</bold></#A9D1F0>"
+      - "<#64748B>• </#64748B><#CBD5E1><#A9D1F0>20</#A9D1F0> Homes • <#A9D1F0>22</#A9D1F0> Vaults • <#A9D1F0>35</#A9D1F0> AH Slots</#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1>Commands: <gold>/speed</gold> (Walk & Fly Speed Control!)</#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1>Instant Teleports (0s Warmup) & Safe-Login Flight</#CBD5E1>"
+      - "<#64748B>• </#64748B><#CBD5E1>Exclusive <#A9D1F0>Sponsor Kit</#A9D1F0> & <#94A3B8>+ All perks from Partner</#94A3B8></#CBD5E1>"
+messages:
+  prefix: "<dark_gray>[<gradient:#00FF5A:#FFD700>Store</gradient>]</dark_gray> "
+  purchase-success: "<green>✔ Unlocked </green><rank><green>!</green>"
+  insufficient-coins: "<yellow>Contact an OWNER or H-DEV to purchase this rank!</yellow>"
+  already-owned: "<#4ADE80>✔ You already own </#4ADE80><rank><#4ADE80> or a higher rank!</#4ADE80>"
+  broadcast: "<gold>✦ <yellow><bold>%player%</bold></yellow> <green>unlocked </green><rank><green>! ✦</green>"

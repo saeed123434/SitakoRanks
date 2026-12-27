@@ -1,0 +1,99 @@
+name: SitakoRanks
+version: '1.0.0'
+main: com.sitakoranks.SitakoRanksPlugin
+api-version: '1.20'
+author: Sitako
+description: Animated Ranks, Above-Head Nametags, Chat, Tablist, Scoreboard, Store & Permission Engine for Paper 1.20.1
+softdepend: [Vault, SitakoEssentials, PlaceholderAPI, SitakoStream, ProtocolLib]
+
+commands:
+  rank:
+    description: Manage player ranks, view rank info, and edit rank permissions live
+    aliases: [ranks, srank, sitakorank, rperm]
+    permission: sitakoranks.admin
+    usage: /rank <set|reset|info|perms|perm|checkperm|list|reload>
+  sb:
+    description: Toggle your sidebar scoreboard
+    aliases: [scoreboard, sitakosb]
+    permission: sitakoranks.sb.toggle
+    usage: /sb toggle
+  pperm:
+    description: OP/Admin Per-Player Online & Offline Permission Manager
+    aliases: [userperm, staffperm, perm]
+    permission: sitakoranks.admin
+    usage: /pperm <add|remove|clear|info|gui> [args]
+  stafflist:
+    description: Roster and Manager for Online and Offline Staff
+    aliases: [staffs, staffmanager]
+    permission: sitakoranks.admin
+    usage: /stafflist [gui]
+  store:
+    description: Open the official server rank store
+    aliases: [buy, rankstore]
+    permission: sitakoranks.store.use
+    usage: /store
+  coins:
+    description: Manage player coins for the rank store (Online & Offline)
+    aliases: [coin]
+    permission: sitakoranks.coins.admin
+    usage: /coins <set|give|take|check|reset> <player> [amount]
+  workbench:
+    description: Open a virtual crafting table anywhere
+    aliases: [wb, crafttable]
+    permission: sitakoranks.perks.workbench
+  enderchest:
+    description: Open your ender chest from anywhere
+    aliases: [ec, echest]
+    permission: sitakoranks.perks.enderchest
+  feed:
+    description: Restore your hunger bar
+    aliases: [eat]
+    permission: sitakoranks.perks.feed
+  heal:
+    description: Restore full health and hunger
+    permission: sitakoranks.perks.heal
+  condense:
+    description: Automatically compact raw ingots and minerals into blocks
+    aliases: [compact, compress]
+    permission: sitakoranks.perks.condense
+  hat:
+    description: Wear the held item as a hat
+    permission: sitakoranks.perks.hat
+  near:
+    description: Scan nearby players
+    aliases: [nearby]
+    permission: sitakoranks.perks.near
+
+permissions:
+  sitakoranks.admin:
+    description: Full administration permissions for SitakoRanks
+    default: op
+  sitakoranks.store.use:
+    description: Allows opening the /store rank GUI
+    default: true
+  sitakoranks.coins.admin:
+    description: Allows checking and modifying player coin balances
+    default: op
+  sitakoranks.perks.workbench:
+    default: op
+  sitakoranks.perks.enderchest:
+    default: op
+  sitakoranks.perks.feed:
+    default: op
+  sitakoranks.perks.heal:
+    default: op
+  sitakoranks.perks.condense:
+    default: op
+  sitakoranks.perks.hat:
+    default: op
+  sitakoranks.perks.near:
+    default: op
+  sitakoranks.chat.color:
+    description: Allows using color and formatting codes in chat
+    default: op
+  sitakoranks.sb.toggle:
+    description: Allows toggling sidebar scoreboard visibility
+    default: true
+  sitakoranks.bypass:
+    description: Allows bypassing rank hierarchy protection and changing own rank
+    default: op

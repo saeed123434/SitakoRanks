@@ -1,0 +1,91 @@
+# ==============================================================================
+# SitakoRanks - Main Configuration (Green & Gold Survival Theme - Full TAB Replacement)
+# Platform: Paper 1.20.1 | MiniMessage & Adventure API
+# ==============================================================================
+
+animation:
+  tick-rate: 2
+  progress-step: 0.04
+  animate-tab-player-names: true
+
+economy:
+  compact-high-amounts: true
+  compact-threshold: 10000.0
+  strip-trailing-zeros: true
+
+chat:
+  enabled: true
+  high-rank-message-color: "<white>"
+  default-message-color: "<gray>"
+  hover-tooltip:
+    enabled: true
+    lines:
+      - "<white><bold>{player}</bold></white>"
+      - "<gray>Rank:</gray> <rank>"
+      - "<gray>Balance:</gray> <gradient:#00FF5A:#FFD700>{balance}</gradient>"
+      - ""
+      - "<yellow>Click to pay this player</yellow>"
+
+nametag:
+  enabled: true
+  hide-vanilla-nametag: true
+  y-offset: 0.40
+  line1: "<dark_gray>[</dark_gray><rank><dark_gray>]</dark_gray> <white>{player}</white>"
+  line2: "<gray>Balance:</gray> <gradient:#00FF5A:#FFD700>{balance}</gradient>"
+  hide-on-sneak: true
+  hide-on-invisibility: true
+  hide-on-spectator: true
+  hide-on-vanish: true
+
+scoreboard:
+  enabled: true
+  enforce-scoreboard: true
+  title: "<bold><gradient:#00FF5A:#55FF55:#FFD700:#55FF55:#00FF5A:%phase%>✦ SITAKO SURVIVAL ✦</gradient></bold>"
+  date-format: "dd/MM/yyyy"
+  lines:
+    - "<dark_gray>⌚ <gray>{date}</gray> <dark_gray>|</dark_gray> <green>Survival</green></dark_gray>"
+    - ""
+    - "<gold><bold>▪ PLAYER INFO</bold></gold>"
+    - "<green>┃</green> <gray>Name:</gray> <white>{player}</white>"
+    - "<green>┃</green> <gray>Rank:</gray> <rank>"
+    - "<green>┃</green> <gray>Balance:</gray> <gradient:#00FF5A:#FFD700>{balance}</gradient>"
+    - "<green>┃</green> <gray>Plot:</gray> {plot}"
+    - "<green>┗</green> <gray>K/D:</gray> <aqua>{kills}</aqua> <dark_gray>/</dark_gray> <red>{deaths}</red>"
+    - " "
+    - "<green><bold>▪ SERVER INFO</bold></green>"
+    - "<gold>┃</gold> <gray>Online:</gray> <green>{online}/{max_online}</green>"
+    - "<gold>┃</gold> <gray>Ping:</gray> <gold>{ping}ms</gold>"
+    - "<gold>┗</gold> <gray>TPS:</gray> <green>{tps}</green>"
+    - "  "
+    - "<gold>⚡</gold> <bold><gradient:#FFD700:#FFEE66:#00FF5A:#FFEE66:#FFD700:%phase%>Play.TakoMc.net</gradient></bold> <gold>⚡</gold>"
+
+tablist:
+  enabled: true
+  player-name-format: "<dark_gray>[</dark_gray><rank><dark_gray>]</dark_gray> <white>{player}</white>"
+  header:
+    - ""
+    - "<bold><gradient:#00FF5A:#55FF55:#FFD700:#55FF55:#00FF5A:%phase%>✦ SITAKO SURVIVAL ✦</gradient></bold>"
+    - "<gray>Welcome, <green>{player}</green> <dark_gray>|</dark_gray> Server: <gold>Survival</gold></gray>"
+    - ""
+  footer:
+    - ""
+    - "<green>▪</green> <white>Wallet:</white> <gradient:#00FF5A:#FFD700>{balance}</gradient> <dark_gray>|</dark_gray> <gold>▪</gold> <white>Bank:</white> <gradient:#FFD700:#FFEE66>{bank}</gradient>"
+    - "<green>▪</green> <white>Online:</white> <green>{online}</green> <dark_gray>|</dark_gray> <gold>▪</gold> <white>Ping:</white> <gold>{ping}ms</gold> <dark_gray>|</dark_gray> <green>▪</green> <white>TPS:</white> <green>{tps}</green>"
+    - "<gold>⚡</gold> <bold><gradient:#FFD700:#FFEE66:#00FF5A:#FFEE66:#FFD700:%phase%>Play.TakoMc.net</gradient></bold> <gold>⚡</gold>"
+    - ""
+
+messages:
+  prefix: "<dark_gray>[<gradient:#00FF5A:#FFD700>SitakoRanks</gradient>]</dark_gray> "
+  no-permission: "<red>You do not have permission to execute this command.</red>"
+  rank-set-success: "<green>Successfully set rank of <white>{player}</white> to <rank> <green>{duration}!</green>"
+  rank-set-notify: "<gold>✦ <green>Your rank has been updated to <rank> <green>{duration}!</green>"
+  rank-reset-success: "<green>Successfully reset <white>{player}</white> to Default rank.</green>"
+  rank-reset-notify: "<yellow>Your rank has been reset to Member.</yellow>"
+  rank-expired-notify: "<red>Your temporary rank has expired. You are now Member.</red>"
+  rank-broadcast: "<gold>✦ <white>{player}</white> <yellow>has received the rank </yellow><rank><yellow>!</yellow>"
+  rank-not-found: "<red>Rank <yellow>{rank}</yellow> does not exist.</red>"
+  player-not-found: "<red>Player <yellow>{player}</yellow> was not found.</red>"
+  invalid-duration: "<red>Invalid duration format. Examples: 30d, 12h, 45m.</red>"
+  reload-success: "<green>SitakoRanks configuration, store, and ranks reloaded successfully!</green>"
+  sb-toggled-on: "<green>Scoreboard has been enabled.</green>"
+  sb-toggled-off: "<yellow>Scoreboard has been disabled.</yellow>"
