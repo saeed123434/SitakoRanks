@@ -1,25 +1,27 @@
-# SitakoRanks
+<div dir="rtl">
 
-> Animated Ranks, Virtual TextDisplay Nametags, Chat, Tablist, Scoreboard, In-Game Store & Vault Permission Engine for Paper 1.20.1.
+# SitakoRanks 🇮🇷
 
-**Version:** `1.0.0` · **Platform:** `Paper 1.20+` · **Java:** `17+` · **Source Files:** `45 main / 8 test`
+> موتور کامل رنک‌های انیمیشن‌دار، نیم‌تگ سه‌بعدی مجازی، چت، تب‌لیست، اسکوربورد، فروشگاه رنک و پرمیشن Vault برای Paper 1.20.1
+
+**نسخه:** `1.0.0` · **پلتفرم:** `Paper 1.20+` · **جاوا:** `17+` · **فایل‌های سورس:** `45 اصلی / 8 تست`
 
 ---
 
-## How It Works
+## نحوه کارکرد پلاگین
 
-Replaces LuckPerms, TAB, and nametag plugins in a single high-performance engine. Supports animated RGB gradients, custom resource-pack `<font:...>` bitmap badges (auto-stripped of `[]` brackets), ProtocolLib packet-based above-head `TextDisplay` nametags, smart-diff 10 FPS Tablist & Scoreboards, temporary timed ranks, secondary suffix ranks, Vault permissions/chat, coins, and an interactive `/store` GUI.
+جایگزین یکپارچه و فوق‌سریع برای LuckPerms، TAB و پلاگین‌های نیم‌تگ است. از گرادیانت‌های متحرک RGB، بج‌های تصویری ریسورس‌پک (`<font:...>`) بدون براکت اضافه، نیم‌تگ‌های پکتی ProtocolLib (بدون موجودیت اضافی روی سرور)، تب‌لیست و اسکوربورد هوشمند ۱۰ فریم بر ثانیه، رنک‌های موقت، رنک دوم (Suffix)، سکه (`/coins`) و فروشگاه رنک (`/store`) پشتیبانی می‌کند.
 
-## Key Features
+## ویژگی‌های کلیدی
 
-- Full Vault Permission & Chat provider with rank inheritance, per-player overrides, and live `/rank perm` GUI.
-- Animated RGB ranks + automatic bracket-free rendering for custom `<font:...>` bitmap badges.
-- ProtocolLib virtual packet `TextDisplay` nametags (zero server entities, zero jitter) + smart-diff Tablist & Scoreboard.
-- Timed ranks, suffix ranks, built-in coin economy (`/coins`), in-game rank `/store`, and donor perk commands.
+- تأمین‌کننده کامل Vault Permission و Chat با ارث‌بری رنک‌ها و ادیتور منویی `/rank perm`.
+- گرادیانت‌های انیمیشن‌دار + حذف خودکار براکت `[]` برای بج‌های گرافیکی `<font:...>`.
+- نیم‌تگ مجازی ProtocolLib (صفر لگ، صفر پرش) + تب‌لیست و اسکوربورد هوشمند.
+- رنک‌های زمان‌دار، رنک پسوندی (Suffix)، سیستم سکه، فروشگاه `/store` و پرک‌های VIP.
 
-## Commands
+## دستورات (Commands)
 
-| Command | Usage | Description |
+| دستور | نحوه استفاده | توضیح |
 | :--- | :--- | :--- |
 | `/rank` | `/rank <set|reset|info|perms|perm|checkperm|list|reload>` | Manage player ranks, view rank info, and edit rank permissions live |
 | `/sb` | `/sb toggle` | Toggle your sidebar scoreboard |
@@ -35,9 +37,9 @@ Replaces LuckPerms, TAB, and nametag plugins in a single high-performance engine
 | `/hat` | `/hat` | Wear the held item as a hat |
 | `/near` | `/near` | Scan nearby players |
 
-## Permissions
+## دسترسی‌ها (Permissions)
 
-| Permission Node | Default | Description |
+| نود دسترسی | پیش‌فرض | توضیح |
 | :--- | :---: | :--- |
 | `sitakoranks.admin` | `op` | Full administration permissions for SitakoRanks |
 | `sitakoranks.store.use` | `true` | Allows opening the /store rank GUI |
@@ -53,22 +55,28 @@ Replaces LuckPerms, TAB, and nametag plugins in a single high-performance engine
 | `sitakoranks.sb.toggle` | `true` | Allows toggling sidebar scoreboard visibility |
 | `sitakoranks.bypass` | `op` | Allows bypassing rank hierarchy protection and changing own rank |
 
-## Configuration & Integrations
+## تنظیمات و پیش‌نیازها
 
-- SQLite (`data.db` / WAL mode)
-- Vault API
-- Optional integrations: `Vault`, `SitakoEssentials`, `PlaceholderAPI`, `SitakoStream`, `ProtocolLib`
-- `config.yml` sections: `animation`, `economy`, `chat`, `nametag`, `scoreboard`, `tablist`, `messages`
+- دیتابیس سبک و سریع **SQLite** (حالت WAL)
+- اتصال به **Vault API**
+- ادغام‌های اختیاری: `Vault`، `SitakoEssentials`، `PlaceholderAPI`، `SitakoStream`، `ProtocolLib`
+- بخش‌های `config.yml`: `animation`، `economy`، `chat`، `nametag`، `scoreboard`، `tablist`، `messages`
 
-## Build & Installation
+## بیلد و نصب (Build & Install)
+
+</div>
 
 ```bash
 mvn clean package
 ```
 
-1. Copy the compiled JAR from `target/` into your server's `plugins/` folder.
-2. Restart the server to generate default configuration files.
+<div dir="rtl">
+
+1. فایل `.jar` ساخته‌شده را از پوشه `target/` به پوشه `plugins/` سرور خود منتقل کنید.
+2. سرور را ری‌استارت کنید تا فایل‌های تنظیمات پیش‌فرض ساخته شوند.
 
 ---
 
-*Part of the **TakoMC / Sitako** custom Minecraft plugin suite.*
+ساخته‌شده با ❤️ توسط **saeed1234** 🇮🇷 — توسعه‌دهنده پلاگین‌های اختصاصی ماینکرفت (**TakoMC / Sitako**)
+
+</div>
